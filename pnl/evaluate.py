@@ -70,7 +70,7 @@ class Vertex:
         r = self.client.models.generate_content(
             model=self.model,
             contents=[t.Part.from_bytes(data=image, mime_type=mime), prompt_for(task)],
-            config=t.GenerateContentConfig(temperature=0, max_output_tokens=2048))
+            config=t.GenerateContentConfig(temperature=0, max_output_tokens=16384))
         return (r.text or "").strip()
 
 

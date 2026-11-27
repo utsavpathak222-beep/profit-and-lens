@@ -46,6 +46,11 @@ def parse_date(s: str) -> date | None:
     s = _clean(s).replace(",", " ")
     s = re.sub(r"(\d)(st|nd|rd|th)\b", r"\1", s)
     s = re.sub(r"\s+", " ", s).strip()
+    if re.fullmatch(r"\d{8}", s):  # DDMMYYYY, the way Indian cheques print the date in boxes
+        try:
+            return datetime.strptime(s, "%d%m%Y").date()
+        except ValueError:
+            return None
     for f in ("%Y-%m-%d", "%d/%m/%Y", "%d-%m-%Y", "%d.%m.%Y", "%d %b %Y", "%d %B %Y", "%b %d %Y", "%B %d %Y",
               "%d/%m/%y", "%d-%b-%Y"):
         try:
@@ -120,7 +125,8 @@ def correct_variants(task: dict) -> list[str]:
         return [a, f"{a}.", f"Answer: {a}"]
     if t == "date":
         d = date.fromisoformat(a)
-        return [a, d.strftime("%d/%m/%Y"), d.strftime("%d %B %Y"), d.strftime("%d-%m-%Y"), d.strftime("%B %d, %Y")]
+        return [a, d.strftime("%d/%m/%Y"), d.strftime("%d %B %Y"), d.strftime("%d-%m-%Y"), d.strftime("%B %d, %Y"),
+                d.strftime("%d%m%Y")]
     if t == "yesno":
         return [a, a.capitalize(), f"{a.capitalize()}."]
     if t == "row":

@@ -75,7 +75,37 @@ def invoice_qs(r: dict, rng: random.Random) -> list[dict]:
                        [f"qty_{it['sno']}" for it in items] + [f"rate_{it['sno']}" for it in items]
                        + [f"taxable_{it['sno']}" for it in items]),
     }
+    audits["gstin_state"] = Q("audit", "The first two digits of a GSTIN are the state code of the registered business. "
+                              "Does the supplier's GSTIN state code match the state in the supplier's address? "
+                              "Answer yes or no.", "yesno", "no" if a == "gstin_state" else "yes",
+                              ["supplier_gstin", "supplier_addr"])
     out.append(audits[a] if a else audits[rng.choice(list(audits))])
+    if r.get("hard"):
+        rates = [g for g in sorted({it["gst_rate"] for it in items}) if sum(it["gst_rate"] == g for it in items) >= 2]
+        if rates:
+            g = rng.choice(rates)
+            sel = [it for it in items if it["gst_rate"] == g]
+            out.append(Q("compute", f"What is the total taxable value, as printed, of all line items charged GST at {g}%?",
+                         "money", _d(sum(it["taxable"] for it in sel)),
+                         [f"gst_{it['sno']}" for it in items] + [f"taxable_{it['sno']}" for it in sel], tol=0.005))
+        taxes = sorted(((it["cgst"] + it["sgst"] + it["igst"], it["sno"]) for it in items), reverse=True)
+        if taxes[0][0] != taxes[1][0]:
+            out.append(Q("compute", "Which line item carries the largest GST amount (CGST + SGST + IGST)? Answer with "
+                         "the S.No.", "row", taxes[0][1],
+                         [f"{k}_{it['sno']}" for it in items for k in ("cgst", "sgst", "igst")]))
+        x = rng.choice(items)
+        xt = x["cgst"] + x["sgst"] + x["igst"]
+        tot_ev = ["total_cgst", "total_sgst", "total_igst"]
+        out.append(rng.choice([
+            Q("compute", f"If line item {x['sno']} were removed from this invoice, what would the total GST (CGST + SGST "
+              "+ IGST) be, in rupees?", "money", _d(tax - xt),
+              tot_ev + [f"{k}_{x['sno']}" for k in ("cgst", "sgst", "igst")], tol=0.005),
+            Q("compute", "What is the effective GST rate on this invoice: total GST as a percentage of the total taxable "
+              "value? Give a number with one decimal place.", "number", f"{tax / p['taxable'] * 100:.2f}",
+              tot_ev + ["total_taxable"], tol=0.1),
+            Q("count", "What is the total quantity across all line items?", "int", sum(it["qty"] for it in items),
+              [f"qty_{it['sno']}" for it in items]),
+        ]))
     out.append(rng.choice([
         Q("unanswerable", "What is the e-way bill number on this invoice?", "absent", ABSENT, []),
         Q("unanswerable", "What is the buyer's phone number?", "absent", ABSENT, []),
@@ -132,6 +162,41 @@ def statement_qs(r: dict, rng: random.Random) -> list[dict]:
                               ["closing", f"bal_{prow[-1]['sno']}"]),
     }
     out.append(audits[a] if a else audits[rng.choice(list(audits))])
+    if r.get("hard"):
+        i0 = rng.randrange(0, len(prow) - 10)
+        win = prow[i0:i0 + rng.randint(8, 12)]
+        d1, d2 = win[0]["date"], win[-1]["date"]
+        out.append(Q("compute", f"What is the total of all withdrawals (debits) dated from {d1.strftime('%d %b %Y')} to "
+                     f"{d2.strftime('%d %b %Y')}, both days included, in rupees?", "money",
+                     _d(sum((x["debit"] or 0) for x in win)),
+                     [f"date_{x['sno']}" for x in prow] + [f"dr_{x['sno']}" for x in win], tol=0.005))
+        amts = sorted(x["debit"] or x["credit"] for x in prow)
+        gaps = [(amts[j + 1] - amts[j], j) for j in range(len(amts) - 1) if 0.25 < j / len(amts) < 0.75]
+        gap, j = max(gaps)
+        thr = int((amts[j] + amts[j + 1]) / 2 / 100) * 100
+        if amts[j] < thr < amts[j + 1]:
+            out.append(Q("count", f"How many transactions (debits and credits together) are for more than "
+                         f"₹{thr:,}?", "int", sum(1 for x in amts if x > thr),
+                         [f"dr_{x['sno']}" for x in prow] + [f"cr_{x['sno']}" for x in prow]))
+        if a != "balance_error":
+            low = min(prow, key=lambda x: x["balance"])
+            out.append(Q("compute", "On which date was the running balance at its lowest?", "date",
+                         low["date"].isoformat(), [f"bal_{x['sno']}" for x in prow] + [f"date_{x['sno']}" for x in prow]))
+        wk = [x for x in prow if x["debit"] and x["date"].weekday() >= 5]
+        if wk:
+            out.append(Q("compute", "What is the total of all withdrawals (debits) made on a Saturday or Sunday, in "
+                         "rupees?", "money", _d(sum(x["debit"] for x in wk)),
+                         [f"date_{x['sno']}" for x in prow] + [f"dr_{x['sno']}" for x in wk], tol=0.005))
+        dates = {x["date"] for x in prow}
+        gaps = [prow[j]["date"] + timedelta(days=1) for j in range(len(prow) - 1)
+                if (prow[j + 1]["date"] - prow[j]["date"]).days >= 2]
+        if gaps:
+            d = rng.choice(gaps)
+            last = [x for x in prow if x["date"] < d][-1]
+            if d not in dates and not (a == "balance_error" and r["anomaly"]["sno"] == last["sno"]):
+                out.append(Q("compute", f"What was the account balance at the end of {d.strftime('%d %b %Y')}, in rupees?",
+                             "money", _d(last["balance"]),
+                             [f"date_{x['sno']}" for x in prow] + [f"bal_{last['sno']}"], tol=0.005))
     out.append(rng.choice([
         Q("unanswerable", "What is the account holder's registered mobile number?", "absent", ABSENT, []),
         Q("unanswerable", "What is the account holder's PAN?", "absent", ABSENT, []),
@@ -202,6 +267,20 @@ def pnl_qs(r: dict, rng: random.Random) -> list[dict]:
                  "exactly one of: " + "; ".join(opts) + ".", "choice", ans,
                  [f"{k}_{i}" for k in ("rev", "oth", "total_income", "mat", "emp", "fin", "dep", "oexp", "total_exp")
                   for i in (0, 1)], options=opts))
+    if r.get("hard"):
+        g = sorted(((c[0][k] - c[1][k]) / c[1][k], lab) for k, lab in PL_EXP)
+        if g[-1][0] - g[-2][0] > Decimal("0.005"):
+            labs = [lab for _, lab in PL_EXP]
+            out.append(Q("compute", f"Which expense line grew the most in percentage terms from {y[1]} to {y[0]}? Answer "
+                         "with exactly one of: " + "; ".join(labs) + ".", "choice", g[-1][1],
+                         [f"{k}_{i}" for k, _ in PL_EXP for i in (0, 1)], options=labs))
+        out.append(rng.choice([
+            Q("compute", f"What would the profit before tax for {y[yi]} have been if finance costs were zero, in rupees "
+              "lakh as shown?", "money", _d(c[yi]["pbt"] + c[yi]["fin"]), [f"pbt_{yi}", f"fin_{yi}"], tol=0.005),
+            Q("compute", f"What share of total expenses in {y[yi]} is employee benefits expense, in percent? Give a "
+              "number with one decimal place.", "number", f"{c[yi]['emp'] / c[yi]['total_exp'] * 100:.2f}",
+              [f"emp_{yi}", f"total_exp_{yi}"], tol=0.1),
+        ]))
     out.append(rng.choice([
         Q("unanswerable", f"What is the basic earnings per share for {y[0]}?", "absent", ABSENT, []),
         Q("unanswerable", "What is the dividend per share declared for the year?", "absent", ABSENT, []),
@@ -222,7 +301,8 @@ def chart_qs(r: dict, rng: random.Random) -> list[dict]:
                      tol=0.05))
     else:
         out.append(Q("chart", f"Estimate the revenue in {q[i]}, in rupees crore, from the chart.", "number", rev[i],
-                     [f"bar_{i}", f"q_{i}"], tol=round(0.04 * span, 1)))
+                     [f"bar_{i}", f"q_{i}"],
+                     tol=round((0.025 if r.get("hard") else 0.04) * span, 1)))
     srt = sorted(rev, reverse=True)
     if lab or (srt[0] - srt[1]) > 0.03 * span:  # only ask if the answer is visually decidable
         top = q[rev.index(srt[0])]
@@ -244,6 +324,20 @@ def chart_qs(r: dict, rng: random.Random) -> list[dict]:
         else:
             out.append(Q("chart", f"Estimate the EBITDA margin in {q[j]}, in percent, from the chart.", "number", mar[j],
                          [f"q_{j}"], tol=1.5))
+    if r.get("hard"):
+        if lab:
+            out.append(Q("compute", "What is the average quarterly revenue across all quarters shown, in rupees crore? "
+                         "Give a number with one decimal place.", "number", f"{sum(rev) / n:.2f}",
+                         [f"rev_{j}" for j in range(n)], tol=0.1))
+        else:
+            out.append(Q("chart", "Estimate the difference between the highest and the lowest quarterly revenue, in "
+                         "rupees crore, from the chart.", "number", f"{max(rev) - min(rev):.2f}",
+                         [f"bar_{j}" for j in range(n)], tol=round(0.04 * span, 1)))
+            inc = sorted(((diffs[j], j + 1) for j in range(n - 1)), reverse=True)
+            if inc[0][0] > 0 and inc[0][0] - inc[1][0] > 0.04 * span:
+                out.append(Q("chart", "Between which two consecutive quarters did revenue rise the most? Answer with the "
+                             "later quarter's label.", "choice", q[inc[0][1]],
+                             [f"bar_{j}" for j in range(n)] + [f"q_{j}" for j in range(n)], options=q))
     nxt = _next_quarter(q[-1])
     out.append(rng.choice([
         Q("unanswerable", f"What was the revenue in {nxt}?", "absent", ABSENT, []),

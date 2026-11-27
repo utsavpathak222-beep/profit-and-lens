@@ -31,6 +31,8 @@ def test_date_and_dmy_swap():
     t = {"answer_type": "date", "answer": "2026-05-04", "tol": 0, "options": None}
     assert check(t, "04/05/2026") and check(t, "4 May 2026") and check(t, "May 4, 2026")
     assert not check(t, "05/04/2026")  # Indian documents are day-first
+    assert check(t, "04052026")  # cheque date boxes read as one digit string
+    assert not check(t, "05042026")
 
 
 def test_choice_nested_options():

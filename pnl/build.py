@@ -60,7 +60,7 @@ def _work(args):
                 for qi, q in enumerate(qs):
                     t = {"id": f"{family}-{seed:05d}-L{level}-q{qi}", "family": family, "level": level,
                          "image": f"images/{name}", "ladder": ladder, "seed": seed, "layout": rec["layout"],
-                         "bilingual": rec["bilingual"], "stamp": bool(stamp),
+                         "bilingual": rec["bilingual"], "hard": rec["hard"], "stamp": bool(stamp),
                          "anomaly": rec["anomaly"]["type"] if rec.get("anomaly") else None, **q}
                     assert check(t, t["answer"]), f"reference answer fails its own checker: {t['id']}"
                     ok, why = check_evidence(t, bx, img, tokens)
