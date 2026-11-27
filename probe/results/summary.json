@@ -332,5 +332,172 @@
     },
     "hallucination_rate": null,
     "false_refusal_rate": 0.0
+  },
+  "local": {
+    "overall": {
+      "n": 206,
+      "correct": 80,
+      "acc": 0.3883,
+      "ci95": [
+        0.324,
+        0.456
+      ]
+    },
+    "by_capability": {
+      "audit": {
+        "n": 24,
+        "correct": 5,
+        "acc": 0.2083,
+        "ci95": [
+          0.092,
+          0.405
+        ]
+      },
+      "chart": {
+        "n": 39,
+        "correct": 18,
+        "acc": 0.4615,
+        "ci95": [
+          0.316,
+          0.614
+        ]
+      },
+      "compute": {
+        "n": 68,
+        "correct": 9,
+        "acc": 0.1324,
+        "ci95": [
+          0.071,
+          0.233
+        ]
+      },
+      "count": {
+        "n": 25,
+        "correct": 9,
+        "acc": 0.36,
+        "ci95": [
+          0.202,
+          0.555
+        ]
+      },
+      "numerals": {
+        "n": 26,
+        "correct": 17,
+        "acc": 0.6538,
+        "ci95": [
+          0.462,
+          0.806
+        ]
+      },
+      "read": {
+        "n": 24,
+        "correct": 22,
+        "acc": 0.9167,
+        "ci95": [
+          0.742,
+          0.977
+        ]
+      }
+    },
+    "by_family": {
+      "chart": {
+        "n": 42,
+        "correct": 18,
+        "acc": 0.4286,
+        "ci95": [
+          0.291,
+          0.578
+        ]
+      },
+      "cheque": {
+        "n": 24,
+        "correct": 16,
+        "acc": 0.6667,
+        "ci95": [
+          0.467,
+          0.82
+        ]
+      },
+      "invoice": {
+        "n": 56,
+        "correct": 25,
+        "acc": 0.4464,
+        "ci95": [
+          0.324,
+          0.576
+        ]
+      },
+      "pnl": {
+        "n": 49,
+        "correct": 12,
+        "acc": 0.2449,
+        "ci95": [
+          0.146,
+          0.381
+        ]
+      },
+      "statement": {
+        "n": 35,
+        "correct": 9,
+        "acc": 0.2571,
+        "ci95": [
+          0.142,
+          0.421
+        ]
+      }
+    },
+    "by_level": {
+      "0": {
+        "n": 49,
+        "correct": 19,
+        "acc": 0.3878,
+        "ci95": [
+          0.264,
+          0.528
+        ]
+      },
+      "1": {
+        "n": 56,
+        "correct": 20,
+        "acc": 0.3571,
+        "ci95": [
+          0.245,
+          0.488
+        ]
+      },
+      "2": {
+        "n": 44,
+        "correct": 17,
+        "acc": 0.3864,
+        "ci95": [
+          0.257,
+          0.534
+        ]
+      },
+      "3": {
+        "n": 57,
+        "correct": 24,
+        "acc": 0.4211,
+        "ci95": [
+          0.302,
+          0.55
+        ]
+      }
+    },
+    "ladder": {
+      "pairs": 0,
+      "l0_acc": null,
+      "l3_acc": null,
+      "broke_under_degradation": 0,
+      "fixed_under_degradation": 0
+    },
+    "audit": {
+      "anomalies": 10,
+      "caught": 1,
+      "clean": 14,
+      "false_alarms": 10
+    },
+    "hallucination_rate": null,
+    "false_refusal_rate": 0.0243
   }
 }

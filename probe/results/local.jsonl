@@ -1,0 +1,206 @@
+{"id": "chart-01004-L0-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "50", "secs": 4.06}
+{"id": "chart-01002-L2-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "450", "secs": 7.43}
+{"id": "chart-01002-L2-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "150", "secs": 9.44}
+{"id": "chart-01004-L0-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Q4 FY25", "secs": 11.42}
+{"id": "chart-01000-L0-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "150", "secs": 13.16}
+{"id": "chart-01000-L0-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "870", "secs": 14.31}
+{"id": "chart-01004-L0-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "200", "secs": 15.95}
+{"id": "chart-01002-L2-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "28.5", "secs": 17.61}
+{"id": "chart-01004-L0-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Q4 FY25", "secs": 15.16}
+{"id": "chart-01006-L2-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "280", "secs": 14.28}
+{"id": "chart-01006-L2-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "25", "secs": 13.05}
+{"id": "chart-01006-L2-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "100", "secs": 11.89}
+{"id": "chart-01007-L3-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "580", "secs": 12.74}
+{"id": "chart-01007-L3-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Q4 FY26", "secs": 12.46}
+{"id": "chart-01007-L3-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "1", "secs": 11.53}
+{"id": "chart-01007-L3-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "300", "secs": 10.72}
+{"id": "chart-01007-L3-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Q4 FY26", "secs": 10.06}
+{"id": "chart-01008-L0-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "175", "secs": 8.9}
+{"id": "chart-01008-L0-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "30", "secs": 9.17}
+{"id": "chart-01009-L1-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "500", "secs": 11.01}
+{"id": "chart-01009-L1-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Q4 FY26", "secs": 11.44}
+{"id": "chart-01009-L1-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "200", "secs": 11.4}
+{"id": "chart-01010-L2-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "720", "secs": 13.04}
+{"id": "chart-01010-L2-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Q4 FY25", "secs": 13.14}
+{"id": "chart-01010-L2-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "400", "secs": 13.07}
+{"id": "chart-01012-L0-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "480", "secs": 12.89}
+{"id": "chart-01012-L0-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Q4 FY25", "secs": 12.87}
+{"id": "chart-01012-L0-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "3", "secs": 10.89}
+{"id": "chart-01012-L0-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "100", "secs": 8.85}
+{"id": "chart-01013-L1-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "600", "secs": 10.69}
+{"id": "chart-01013-L1-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "2", "secs": 9.17}
+{"id": "chart-01013-L1-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "22", "secs": 9.09}
+{"id": "chart-01013-L1-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "300", "secs": 9.05}
+{"id": "chart-01013-L1-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Q4 FY25", "secs": 8.93}
+{"id": "chart-01014-L2-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "1350", "secs": 10.68}
+{"id": "chart-01014-L2-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Q4 FY25", "secs": 10.88}
+{"id": "chart-01014-L2-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "12", "secs": 10.73}
+{"id": "chart-01014-L2-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "1000", "secs": 8.93}
+{"id": "chart-01014-L2-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Q4 FY24", "secs": 9.14}
+{"id": "chart-01015-L3-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "570", "secs": 11.23}
+{"id": "chart-01015-L3-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Q1 FY25", "secs": 11.2}
+{"id": "chart-01015-L3-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "150", "secs": 10.8}
+{"id": "cheque-01002-L2-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Shree Distributors Limited", "secs": 9.39}
+{"id": "cheque-01002-L2-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "6778", "secs": 9.38}
+{"id": "cheque-01002-L2-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "6778", "secs": 9.53}
+{"id": "cheque-01002-L2-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "yes", "secs": 9.52}
+{"id": "cheque-01003-L3-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "14072026", "secs": 11.4}
+{"id": "cheque-01003-L3-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "362017", "secs": 9.42}
+{"id": "cheque-01003-L3-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "yes", "secs": 9.39}
+{"id": "cheque-01003-L3-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "yes", "secs": 9.51}
+{"id": "cheque-01010-L2-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "PUNB0921465", "secs": 11.14}
+{"id": "cheque-01010-L2-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "1772", "secs": 11.23}
+{"id": "cheque-01010-L2-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "yes", "secs": 11.11}
+{"id": "cheque-01010-L2-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "yes", "secs": 11.05}
+{"id": "cheque-01013-L1-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "03072026", "secs": 11.36}
+{"id": "cheque-01013-L1-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "20245", "secs": 11.49}
+{"id": "cheque-01013-L1-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "yes", "secs": 11.72}
+{"id": "cheque-01013-L1-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "yes", "secs": 11.98}
+{"id": "cheque-01014-L2-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "10062026", "secs": 12.05}
+{"id": "cheque-01014-L2-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "98811", "secs": 12.06}
+{"id": "cheque-01014-L2-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "yes", "secs": 12.06}
+{"id": "cheque-01014-L2-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "yes", "secs": 12.09}
+{"id": "cheque-01015-L3-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Om Enterprises & Co.", "secs": 10.43}
+{"id": "cheque-01015-L3-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "3872", "secs": 10.47}
+{"id": "cheque-01015-L3-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "3872", "secs": 10.54}
+{"id": "cheque-01015-L3-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "yes", "secs": 10.3}
+{"id": "invoice-01000-L0-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "11/08/2026", "secs": 10.14}
+{"id": "invoice-01000-L0-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "1361022", "secs": 10.5}
+{"id": "invoice-01000-L0-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "12", "secs": 10.73}
+{"id": "invoice-01000-L0-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "80794.35", "secs": 11.39}
+{"id": "invoice-01000-L0-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "11", "secs": 10.95}
+{"id": "invoice-01000-L0-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "675", "secs": 10.92}
+{"id": "invoice-01000-L0-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "12", "secs": 10.83}
+{"id": "invoice-01000-L0-q7", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "280", "secs": 10.97}
+{"id": "invoice-01001-L1-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "187362", "secs": 10.62}
+{"id": "invoice-01001-L1-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "10", "secs": 10.36}
+{"id": "invoice-01001-L1-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "3125", "secs": 10.53}
+{"id": "invoice-01001-L1-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "yes", "secs": 10.11}
+{"id": "invoice-01001-L1-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "1980.00", "secs": 10.26}
+{"id": "invoice-01001-L1-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "9", "secs": 10.08}
+{"id": "invoice-01001-L1-q7", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "18.8", "secs": 10.21}
+{"id": "invoice-01003-L3-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "TI/2026-27/2079", "secs": 11.99}
+{"id": "invoice-01003-L3-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "5626957", "secs": 10.35}
+{"id": "invoice-01003-L3-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "762616.80", "secs": 10.58}
+{"id": "invoice-01003-L3-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "2,000.00", "secs": 10.49}
+{"id": "invoice-01003-L3-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "8", "secs": 10.18}
+{"id": "invoice-01005-L1-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "33XZJCA6528Q1Z4", "secs": 11.89}
+{"id": "invoice-01005-L1-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "14212826", "secs": 12.3}
+{"id": "invoice-01005-L1-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "2", "secs": 12.1}
+{"id": "invoice-01005-L1-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "12,07,500.00", "secs": 10.73}
+{"id": "invoice-01005-L1-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "9", "secs": 10.61}
+{"id": "invoice-01005-L1-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "1,16,81,088.00", "secs": 11.05}
+{"id": "invoice-01005-L1-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "4", "secs": 10.82}
+{"id": "invoice-01005-L1-q7", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "197", "secs": 10.99}
+{"id": "invoice-01010-L2-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "SL/2026-27/1944", "secs": 11.27}
+{"id": "invoice-01010-L2-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "5766215.00", "secs": 11.38}
+{"id": "invoice-01010-L2-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "15", "secs": 11.42}
+{"id": "invoice-01010-L2-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "0.00", "secs": 11.07}
+{"id": "invoice-01010-L2-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "not present", "secs": 11.12}
+{"id": "invoice-01010-L2-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "10", "secs": 10.48}
+{"id": "invoice-01011-L3-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "13-06-2026", "secs": 12.81}
+{"id": "invoice-01011-L3-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "13673180", "secs": 13.36}
+{"id": "invoice-01011-L3-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "13", "secs": 11.07}
+{"id": "invoice-01011-L3-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "13,67,831.80", "secs": 11.35}
+{"id": "invoice-01011-L3-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "not present", "secs": 11.44}
+{"id": "invoice-01011-L3-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "12", "secs": 11.46}
+{"id": "invoice-01012-L0-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "03HAYCW5848Y3ZE", "secs": 13.95}
+{"id": "invoice-01012-L0-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "546744", "secs": 14.05}
+{"id": "invoice-01012-L0-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "10", "secs": 11.76}
+{"id": "invoice-01012-L0-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "37960.00", "secs": 11.71}
+{"id": "invoice-01012-L0-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "yes", "secs": 11.65}
+{"id": "invoice-01012-L0-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "257994", "secs": 11.38}
+{"id": "invoice-01012-L0-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "10", "secs": 11.47}
+{"id": "invoice-01012-L0-q7", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "18.0", "secs": 11.64}
+{"id": "invoice-01013-L1-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "INV/2026-27/3517", "secs": 11.69}
+{"id": "invoice-01013-L1-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "3704254", "secs": 12.4}
+{"id": "invoice-01013-L1-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "5", "secs": 12.94}
+{"id": "invoice-01013-L1-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "1,94,400", "secs": 13.52}
+{"id": "invoice-01013-L1-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "yes", "secs": 13.82}
+{"id": "invoice-01013-L1-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "349.5", "secs": 13.93}
+{"id": "invoice-01013-L1-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "13", "secs": 14.04}
+{"id": "invoice-01013-L1-q7", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "4510000", "secs": 14.16}
+{"id": "pnl-01003-L3-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "890600", "secs": 12.81}
+{"id": "pnl-01003-L3-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "11662630", "secs": 11.91}
+{"id": "pnl-01003-L3-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "12.9", "secs": 11.09}
+{"id": "pnl-01003-L3-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "3", "secs": 9.69}
+{"id": "pnl-01003-L3-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Total income, FY 2024-25", "secs": 9.73}
+{"id": "pnl-01003-L3-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Depreciation and amortisation", "secs": 9.09}
+{"id": "pnl-01003-L3-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "1,557.34", "secs": 8.83}
+{"id": "pnl-01004-L0-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "5733.77", "secs": 8.88}
+{"id": "pnl-01004-L0-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "159180", "secs": 7.63}
+{"id": "pnl-01004-L0-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "-1.1", "secs": 7.72}
+{"id": "pnl-01004-L0-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "4", "secs": 7.76}
+{"id": "pnl-01004-L0-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Total income, FY 2024-25", "secs": 8.45}
+{"id": "pnl-01004-L0-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Employee benefits expense", "secs": 7.89}
+{"id": "pnl-01004-L0-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "2127.22", "secs": 8.04}
+{"id": "pnl-01008-L0-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "15250.00", "secs": 8.42}
+{"id": "pnl-01008-L0-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "1529150", "secs": 7.93}
+{"id": "pnl-01008-L0-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "8.2", "secs": 7.69}
+{"id": "pnl-01008-L0-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "4", "secs": 7.41}
+{"id": "pnl-01008-L0-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Total income, FY 2024-25", "secs": 7.88}
+{"id": "pnl-01008-L0-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Other expenses", "secs": 7.24}
+{"id": "pnl-01008-L0-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "2043.50", "secs": 7.38}
+{"id": "pnl-01009-L1-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "2162.00", "secs": 9.19}
+{"id": "pnl-01009-L1-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "41577", "secs": 8.69}
+{"id": "pnl-01009-L1-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "15.0", "secs": 8.55}
+{"id": "pnl-01009-L1-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "4", "secs": 8.54}
+{"id": "pnl-01009-L1-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Total income, FY 2025-26", "secs": 9.26}
+{"id": "pnl-01009-L1-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Cost of materials consumed", "secs": 8.9}
+{"id": "pnl-01009-L1-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "555.62", "secs": 9.19}
+{"id": "pnl-01011-L3-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "8270.46", "secs": 10.34}
+{"id": "pnl-01011-L3-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "2364110", "secs": 8.33}
+{"id": "pnl-01011-L3-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "10.0", "secs": 8.29}
+{"id": "pnl-01011-L3-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "4", "secs": 8.09}
+{"id": "pnl-01011-L3-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Total income, FY 2024-25", "secs": 8.59}
+{"id": "pnl-01011-L3-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Finance costs", "secs": 7.9}
+{"id": "pnl-01011-L3-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "7.3", "secs": 7.7}
+{"id": "pnl-01012-L0-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "53017.60", "secs": 7.92}
+{"id": "pnl-01012-L0-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "4126010", "secs": 6.75}
+{"id": "pnl-01012-L0-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "11.3", "secs": 6.83}
+{"id": "pnl-01012-L0-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "4", "secs": 6.69}
+{"id": "pnl-01012-L0-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Total income, FY 2024-25", "secs": 7.3}
+{"id": "pnl-01012-L0-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Cost of materials consumed", "secs": 6.88}
+{"id": "pnl-01012-L0-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "18.1", "secs": 6.97}
+{"id": "pnl-01013-L1-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "10702298", "secs": 7.83}
+{"id": "pnl-01013-L1-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "4", "secs": 7.39}
+{"id": "pnl-01013-L1-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Employee benefits expense", "secs": 7.28}
+{"id": "pnl-01013-L1-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "1,43,262.04", "secs": 7.65}
+{"id": "pnl-01014-L2-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "4", "secs": 9.12}
+{"id": "pnl-01014-L2-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Depreciation and amortisation", "secs": 8.71}
+{"id": "pnl-01014-L2-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "942.10", "secs": 8.76}
+{"id": "statement-01001-L1-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Vivaan Shah", "secs": 13.07}
+{"id": "statement-01001-L1-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "4,46,388.50", "secs": 15.97}
+{"id": "statement-01001-L1-q2", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "20", "secs": 18.4}
+{"id": "statement-01001-L1-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "10000", "secs": 20.72}
+{"id": "statement-01001-L1-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "1", "secs": 22.51}
+{"id": "statement-01001-L1-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "10000", "secs": 23.53}
+{"id": "statement-01001-L1-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "10", "secs": 25.7}
+{"id": "statement-01001-L1-q7", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "4,46,388.50", "secs": 28.35}
+{"id": "statement-01001-L1-q8", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "not present", "secs": 26.47}
+{"id": "statement-01001-L1-q9", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "5,57,562.50", "secs": 25.58}
+{"id": "statement-01003-L3-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Tanvi Gupta", "secs": 26.78}
+{"id": "statement-01003-L3-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "2,59,217.25", "secs": 26.49}
+{"id": "statement-01003-L3-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "2", "secs": 25.68}
+{"id": "statement-01003-L3-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "10", "secs": 24.65}
+{"id": "statement-01006-L2-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Meera Singh", "secs": 29.95}
+{"id": "statement-01006-L2-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "5,12,828.00", "secs": 32.41}
+{"id": "statement-01006-L2-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "9,742.00", "secs": 34.48}
+{"id": "statement-01006-L2-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "47", "secs": 35.72}
+{"id": "statement-01006-L2-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "10446.00", "secs": 36.34}
+{"id": "statement-01006-L2-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "10", "secs": 38.18}
+{"id": "statement-01006-L2-q7", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "2,68,527.00", "secs": 41.17}
+{"id": "statement-01006-L2-q8", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "not present", "secs": 43.76}
+{"id": "statement-01006-L2-q9", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "5,12,828.00", "secs": 40.69}
+{"id": "statement-01007-L3-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "Yash Shah", "secs": 39.66}
+{"id": "statement-01007-L3-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "5,01,069.25", "secs": 38.04}
+{"id": "statement-01007-L3-q3", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "6,213.50", "secs": 36.31}
+{"id": "statement-01007-L3-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "5,01,069.25", "secs": 34.62}
+{"id": "statement-01007-L3-q5", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "1,384.00", "secs": 33.08}
+{"id": "statement-01007-L3-q6", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "10", "secs": 30.69}
+{"id": "statement-01007-L3-q7", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "5,01,069.25", "secs": 29.23}
+{"id": "statement-01007-L3-q8", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "not present", "secs": 26.76}
+{"id": "statement-01007-L3-q9", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "3,914,142.25", "secs": 25.16}
+{"id": "statement-01015-L3-q0", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "ICICI0778101", "secs": 27.78}
+{"id": "statement-01015-L3-q1", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "12,16,955.00", "secs": 28.77}
+{"id": "statement-01015-L3-q4", "model": "Qwen3-VL-4B-Instruct-int4-ov", "response": "12,16,955.00", "secs": 29.23}

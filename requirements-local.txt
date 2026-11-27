@@ -1,0 +1,4 @@
+# Optional: the free local baseline (make eval MODEL=local). Model folder: OpenVINO/Qwen3-VL-4B-Instruct-int4-ov from Hugging Face,
+# placed at ~/Tools/models/ or pointed to with PNL_LOCAL. Device: PNL_LOCAL_DEVICE (GPU by default, CPU works but is slow).
+openvino==2026.4.1
+openvino-genai==2026.4.1.0

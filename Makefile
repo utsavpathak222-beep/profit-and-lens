@@ -27,6 +27,7 @@ verify: test selftest smoke   ## what the Docker image runs by default; needs no
 	$(PY) -m pnl.evaluate --model replay:local --tasks tasks
 	$(PY) -m pnl.evaluate --model replay:gemini-flash --tasks probe --out probe/results
 	$(PY) -m pnl.evaluate --model replay:gemini-pro --tasks probe --out probe/results
+	$(PY) -m pnl.evaluate --model replay:local --tasks probe --out probe/results
 	$(PY) -m pnl.report --results results --tasks tasks
 	$(PY) -m pnl.report --results probe/results --tasks probe
 
