@@ -75,7 +75,8 @@ class Vertex:
         if not text:  # empty candidate (seen on preview models): raise so the caller retries, keeping the reason
             fr = r.candidates[0].finish_reason if r.candidates else getattr(r.prompt_feedback, "block_reason", None)
             raise RuntimeError(f"empty response, finish_reason={fr}")
-        return text
+        u = r.usage_metadata
+        return text, {"in": u.prompt_token_count, "out": (u.candidates_token_count or 0) + (u.thoughts_token_count or 0)}
 
 
 class Anthropic:
@@ -137,8 +138,13 @@ def run(model: str, tasks_dir: str, out_dir: str, limit: int | None, workers: in
             for attempt in range(5):
                 try:
                     t0 = time.time()
-                    resp = call(t, img, mime)
-                    return {"id": t["id"], "model": model_id, "response": resp, "secs": round(time.time() - t0, 2)}
+                    resp, usage = call(t, img, mime), None
+                    if isinstance(resp, tuple):  # adapters may also report token usage
+                        resp, usage = resp
+                    rec = {"id": t["id"], "model": model_id, "response": resp, "secs": round(time.time() - t0, 2)}
+                    if usage:
+                        rec["tokens"] = usage
+                    return rec
                 except Exception as e:  # rate limits and transient errors: back off and retry
                     err = f"{type(e).__name__}: {e}"[:300]
                     time.sleep(min(60, 2 ** attempt + random.random()))
