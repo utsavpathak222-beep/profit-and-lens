@@ -185,7 +185,7 @@ def statement_qs(r: dict, rng: random.Random) -> list[dict]:
         wk = [x for x in prow if x["debit"] and x["date"].weekday() >= 5]
         if wk:
             out.append(Q("compute", "What is the total of all withdrawals (debits) made on a Saturday or Sunday, in "
-                         "rupees?", "money", _d(sum(x["debit"] for x in wk)),
+                         "rupees? Work out the day of the week from each date.", "money", _d(sum(x["debit"] for x in wk)),
                          [f"date_{x['sno']}" for x in prow] + [f"dr_{x['sno']}" for x in wk], tol=0.005))
         dates = {x["date"] for x in prow}
         gaps = [prow[j]["date"] + timedelta(days=1) for j in range(len(prow) - 1)

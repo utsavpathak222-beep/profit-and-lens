@@ -124,6 +124,9 @@ def render_chart(rec: dict) -> tuple[bytes, dict]:
     ax.set_ylabel("Revenue (₹ crore)")
     ax.set_title(f"{rec['company']}: Quarterly revenue" + (" and EBITDA margin" if rec["kind"] == "bar_line" else ""))
     ax.spines[["top", "right"]].set_visible(False)
+    if rec.get("hard") and not rec["labels"]:  # sparse axis: estimates must interpolate between few ticks
+        from matplotlib.ticker import MaxNLocator
+        ax.yaxis.set_major_locator(MaxNLocator(3))
     texts = {}
     if rec["labels"]:
         for i, b in enumerate(bars):

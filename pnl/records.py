@@ -185,8 +185,8 @@ def statement(rng: random.Random, anomaly: str | None = None, hard: bool = False
     code, bank = rng.choice(BANKS)
     start = rand_date(rng, date(2026, 4, 1), 150)
     opening = money(rng.randint(5_000, 4_50_000) + rng.choice([0, 0.5, 0.25, 0.75]))
-    n = rng.randint(26, 34) if hard else rng.randint(10, 18)
-    span = 60 if hard else 30  # hard statements cover two months so every row keeps a unique date
+    n = rng.randint(40, 55) if hard else rng.randint(10, 18)
+    span = 90 if hard else 30  # hard statements cover a quarter so every row keeps a unique date
     days = sorted(rng.sample(range(0, span), n))
     kinds = (["upi_dr"] * 6 + ["upi_cr"] * 2 + ["atm", "emi", "neft_dr", "chq", "salary"])
     rows, bal = [], opening

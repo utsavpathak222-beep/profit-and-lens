@@ -71,7 +71,11 @@ class Vertex:
             model=self.model,
             contents=[t.Part.from_bytes(data=image, mime_type=mime), prompt_for(task)],
             config=t.GenerateContentConfig(temperature=0, max_output_tokens=16384))
-        return (r.text or "").strip()
+        text = (r.text or "").strip()
+        if not text:  # empty candidate (seen on preview models): raise so the caller retries, keeping the reason
+            fr = r.candidates[0].finish_reason if r.candidates else getattr(r.prompt_feedback, "block_reason", None)
+            raise RuntimeError(f"empty response, finish_reason={fr}")
+        return text
 
 
 class Anthropic:
