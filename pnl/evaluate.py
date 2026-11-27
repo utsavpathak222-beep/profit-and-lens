@@ -26,7 +26,7 @@ MODELS = {
     "gemini-flash": ("vertex", os.environ.get("PNL_GEMINI_FLASH", "gemini-3.8-flash")),
     "claude": ("anthropic", os.environ.get("PNL_CLAUDE", "claude-sonnet-5-5")),
     "gpt": ("openai", os.environ.get("PNL_OPENAI", "gpt-5")),
-    "local": ("openvino", os.environ.get("PNL_LOCAL", "")),
+    "local": ("openvino", os.environ.get("PNL_LOCAL", str(Path.home() / "Tools/models/Qwen3-VL-4B-Instruct-int4-ov"))),
     "mock": ("mock", "mock"),
 }
 
@@ -106,7 +106,28 @@ class OpenAI:
         return (r.choices[0].message.content or "").strip()
 
 
-ADAPTERS = {"mock": Mock, "vertex": Vertex, "anthropic": Anthropic, "openai": OpenAI}
+class OpenVINO:
+    """Free local baseline: an int4 open-weights vision model on the local GPU via OpenVINO GenAI."""
+
+    def __init__(self, model_dir):
+        import openvino_genai as og
+        self.pipe = og.VLMPipeline(model_dir, os.environ.get("PNL_LOCAL_DEVICE", "GPU"))
+        self.cfg = og.GenerationConfig()
+        self.cfg.max_new_tokens = 256
+        self.lock = threading.Lock()  # one pipeline, one GPU: calls are serialised
+
+    def __call__(self, task, image, mime):
+        import io
+        import numpy as np
+        import openvino as ov
+        from PIL import Image
+        arr = np.array(Image.open(io.BytesIO(image)).convert("RGB"), dtype=np.uint8)[None]
+        with self.lock:
+            out = self.pipe.generate(prompt_for(task), images=[ov.Tensor(arr)], generation_config=self.cfg)
+        return str(out.texts[0] if hasattr(out, "texts") else out).strip()
+
+
+ADAPTERS = {"mock": Mock, "vertex": Vertex, "anthropic": Anthropic, "openai": OpenAI, "openvino": OpenVINO}
 
 
 # ------------------------------------------------------------------ run
@@ -141,7 +162,7 @@ def run(model: str, tasks_dir: str, out_dir: str, limit: int | None, workers: in
                     resp, usage = call(t, img, mime), None
                     if isinstance(resp, tuple):  # adapters may also report token usage
                         resp, usage = resp
-                    rec = {"id": t["id"], "model": model_id, "response": resp, "secs": round(time.time() - t0, 2)}
+                    rec = {"id": t["id"], "model": Path(model_id).name, "response": resp, "secs": round(time.time() - t0, 2)}
                     if usage:
                         rec["tokens"] = usage
                     return rec
