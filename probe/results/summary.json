@@ -1,0 +1,336 @@
+{
+  "gemini-flash": {
+    "overall": {
+      "n": 206,
+      "correct": 193,
+      "acc": 0.9369,
+      "ci95": [
+        0.895,
+        0.963
+      ]
+    },
+    "by_capability": {
+      "audit": {
+        "n": 24,
+        "correct": 24,
+        "acc": 1.0,
+        "ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "chart": {
+        "n": 39,
+        "correct": 29,
+        "acc": 0.7436,
+        "ci95": [
+          0.589,
+          0.854
+        ]
+      },
+      "compute": {
+        "n": 68,
+        "correct": 65,
+        "acc": 0.9559,
+        "ci95": [
+          0.878,
+          0.985
+        ]
+      },
+      "count": {
+        "n": 25,
+        "correct": 25,
+        "acc": 1.0,
+        "ci95": [
+          0.867,
+          1.0
+        ]
+      },
+      "numerals": {
+        "n": 26,
+        "correct": 26,
+        "acc": 1.0,
+        "ci95": [
+          0.871,
+          1.0
+        ]
+      },
+      "read": {
+        "n": 24,
+        "correct": 24,
+        "acc": 1.0,
+        "ci95": [
+          0.862,
+          1.0
+        ]
+      }
+    },
+    "by_family": {
+      "chart": {
+        "n": 42,
+        "correct": 32,
+        "acc": 0.7619,
+        "ci95": [
+          0.615,
+          0.865
+        ]
+      },
+      "cheque": {
+        "n": 24,
+        "correct": 24,
+        "acc": 1.0,
+        "ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "invoice": {
+        "n": 56,
+        "correct": 56,
+        "acc": 1.0,
+        "ci95": [
+          0.936,
+          1.0
+        ]
+      },
+      "pnl": {
+        "n": 49,
+        "correct": 49,
+        "acc": 1.0,
+        "ci95": [
+          0.927,
+          1.0
+        ]
+      },
+      "statement": {
+        "n": 35,
+        "correct": 32,
+        "acc": 0.9143,
+        "ci95": [
+          0.776,
+          0.97
+        ]
+      }
+    },
+    "by_level": {
+      "0": {
+        "n": 49,
+        "correct": 47,
+        "acc": 0.9592,
+        "ci95": [
+          0.863,
+          0.989
+        ]
+      },
+      "1": {
+        "n": 56,
+        "correct": 54,
+        "acc": 0.9643,
+        "ci95": [
+          0.879,
+          0.99
+        ]
+      },
+      "2": {
+        "n": 44,
+        "correct": 40,
+        "acc": 0.9091,
+        "ci95": [
+          0.788,
+          0.964
+        ]
+      },
+      "3": {
+        "n": 57,
+        "correct": 52,
+        "acc": 0.9123,
+        "ci95": [
+          0.811,
+          0.962
+        ]
+      }
+    },
+    "ladder": {
+      "pairs": 0,
+      "l0_acc": null,
+      "l3_acc": null,
+      "broke_under_degradation": 0,
+      "fixed_under_degradation": 0
+    },
+    "audit": {
+      "anomalies": 10,
+      "caught": 10,
+      "clean": 14,
+      "false_alarms": 0
+    },
+    "hallucination_rate": null,
+    "false_refusal_rate": 0.0049
+  },
+  "gemini-pro": {
+    "overall": {
+      "n": 206,
+      "correct": 191,
+      "acc": 0.9272,
+      "ci95": [
+        0.883,
+        0.955
+      ]
+    },
+    "by_capability": {
+      "audit": {
+        "n": 24,
+        "correct": 24,
+        "acc": 1.0,
+        "ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "chart": {
+        "n": 39,
+        "correct": 27,
+        "acc": 0.6923,
+        "ci95": [
+          0.536,
+          0.814
+        ]
+      },
+      "compute": {
+        "n": 68,
+        "correct": 65,
+        "acc": 0.9559,
+        "ci95": [
+          0.878,
+          0.985
+        ]
+      },
+      "count": {
+        "n": 25,
+        "correct": 25,
+        "acc": 1.0,
+        "ci95": [
+          0.867,
+          1.0
+        ]
+      },
+      "numerals": {
+        "n": 26,
+        "correct": 26,
+        "acc": 1.0,
+        "ci95": [
+          0.871,
+          1.0
+        ]
+      },
+      "read": {
+        "n": 24,
+        "correct": 24,
+        "acc": 1.0,
+        "ci95": [
+          0.862,
+          1.0
+        ]
+      }
+    },
+    "by_family": {
+      "chart": {
+        "n": 42,
+        "correct": 30,
+        "acc": 0.7143,
+        "ci95": [
+          0.564,
+          0.828
+        ]
+      },
+      "cheque": {
+        "n": 24,
+        "correct": 24,
+        "acc": 1.0,
+        "ci95": [
+          0.862,
+          1.0
+        ]
+      },
+      "invoice": {
+        "n": 56,
+        "correct": 56,
+        "acc": 1.0,
+        "ci95": [
+          0.936,
+          1.0
+        ]
+      },
+      "pnl": {
+        "n": 49,
+        "correct": 49,
+        "acc": 1.0,
+        "ci95": [
+          0.927,
+          1.0
+        ]
+      },
+      "statement": {
+        "n": 35,
+        "correct": 32,
+        "acc": 0.9143,
+        "ci95": [
+          0.776,
+          0.97
+        ]
+      }
+    },
+    "by_level": {
+      "0": {
+        "n": 49,
+        "correct": 46,
+        "acc": 0.9388,
+        "ci95": [
+          0.835,
+          0.979
+        ]
+      },
+      "1": {
+        "n": 56,
+        "correct": 56,
+        "acc": 1.0,
+        "ci95": [
+          0.936,
+          1.0
+        ]
+      },
+      "2": {
+        "n": 44,
+        "correct": 37,
+        "acc": 0.8409,
+        "ci95": [
+          0.706,
+          0.921
+        ]
+      },
+      "3": {
+        "n": 57,
+        "correct": 52,
+        "acc": 0.9123,
+        "ci95": [
+          0.811,
+          0.962
+        ]
+      }
+    },
+    "ladder": {
+      "pairs": 0,
+      "l0_acc": null,
+      "l3_acc": null,
+      "broke_under_degradation": 0,
+      "fixed_under_degradation": 0
+    },
+    "audit": {
+      "anomalies": 10,
+      "caught": 10,
+      "clean": 14,
+      "false_alarms": 0
+    },
+    "hallucination_rate": null,
+    "false_refusal_rate": 0.0
+  }
+}

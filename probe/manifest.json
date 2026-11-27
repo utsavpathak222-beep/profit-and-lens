@@ -1,0 +1,43 @@
+{
+  "per_family": 16,
+  "start_seed": 1000,
+  "ladder_every": 0,
+  "ocr_validation": true,
+  "tasks": 464,
+  "rejected": 42,
+  "images": 80,
+  "by_family": {
+    "chart": 73,
+    "cheque": 80,
+    "invoice": 107,
+    "pnl": 100,
+    "statement": 104
+  },
+  "by_capability": {
+    "chart": 48,
+    "unanswerable": 80,
+    "count": 51,
+    "compute": 107,
+    "read": 60,
+    "numerals": 61,
+    "audit": 57
+  },
+  "by_level": {
+    "0": 118,
+    "1": 125,
+    "2": 112,
+    "3": 109
+  },
+  "reject_reasons": {
+    "occluded": 17,
+    "illegible": 25
+  },
+  "reject_by_level": {
+    "1": 6,
+    "3": 26,
+    "2": 8,
+    "0": 2
+  },
+  "tasks_sha256": "a44bcf69c41583a3df7010df2a2da0f29d128a57b2c34d0d6465803a04b64fa1",
+  "seconds": 207
+}
