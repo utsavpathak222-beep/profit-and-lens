@@ -1,0 +1,28 @@
+<div id="doc" style="--w: 1300px; height: 600px; padding: 0; border: 1px solid #9aa; background: linear-gradient(135deg, #eaf4f7, #f8fbf2 50%, #e8eff8); font-family: Arial, 'Liberation Sans', sans-serif;">
+  <div style="position:absolute; left:40px; top:28px">
+    <div style="font-size:26px; font-weight:700; color:#173a6b" data-ev="bank">{{ r.bank }}</div>
+    <div style="font-size:14px">{{ r.branch }} Branch | IFSC: <span data-ev="ifsc">{{ r.ifsc }}</span></div>
+  </div>
+  <div style="position:absolute; right:48px; top:34px; font-size:14px">Date
+    <span data-ev="date" style="margin-left:8px; padding:0 6px; border-bottom:1px solid #333; font:26px 'Segoe Print','Comic Sans MS','Comic Neue',cursive; color:#1a2a6c; letter-spacing:9px">{{ p.date.strftime('%d%m%Y') }}</span>
+    <div style="font-size:11px; text-align:right; color:#555">D D M M Y Y Y Y</div>
+  </div>
+  <div style="position:absolute; left:40px; top:140px; right:60px; font-size:17px; border-bottom:1px solid #333; padding-bottom:4px">
+    Pay <span data-ev="payee" style="font:26px 'Segoe Print','Comic Sans MS',cursive; color:#1a2a6c; margin-left:24px">{{ p.payee }}</span>
+    <span style="float:right; margin-top:10px">or Bearer</span>
+  </div>
+  <div style="position:absolute; left:40px; top:210px; width:860px; font-size:17px; line-height:58px">
+    Rupees <span data-ev="words" style="font:22px 'Segoe Print','Comic Sans MS',cursive; color:#1a2a6c; border-bottom:1px solid #333">{{ p.words }}</span>
+  </div>
+  <div style="position:absolute; right:60px; top:236px; border:2px solid #333; padding:8px 14px; font-size:20px; background:#fff">
+    &#8377; <span data-ev="figures" style="font:26px 'Segoe Print','Comic Sans MS',cursive; color:#1a2a6c">{{ p.figures | inr }}/-</span>
+  </div>
+  <div style="position:absolute; left:40px; top:400px; font-size:15px">A/c No. <b data-ev="account">{{ r.account }}</b></div>
+  <div style="position:absolute; right:70px; top:380px; text-align:center; font-size:13px">
+    <div class="sign" data-ev="drawer_sign">{{ r.drawer.split()[0] }}</div>
+    <div>{{ r.drawer }}</div><div>Please sign above</div>
+  </div>
+  <div style="position:absolute; left:0; right:0; bottom:22px; text-align:center; font:24px 'OCR A Extended','Courier New',monospace; letter-spacing:6px" data-ev="micr">&#9889;{{ r.cheque_no }}&#9889; {{ r.micr }}&#9878; {{ r.account[-6:] }}&#9879; 31</div>
+  <span data-ev="cheque_no" style="position:absolute; left:40px; top:470px; font-size:13px">Cheque No. {{ r.cheque_no }}</span>
+  {% if stamp %}<div class="stamp" style="left:{{ stamp.x }}px; top:{{ stamp.y }}px" data-stamp="1">{{ stamp.text }}</div>{% endif %}
+</div>

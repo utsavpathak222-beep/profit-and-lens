@@ -1,0 +1,34 @@
+<div id="doc" style="--w: 1120px">
+  <div style="display:flex; justify-content:space-between; align-items:flex-start">
+    <div><h1 style="text-align:left" data-ev="bank">{{ r.bank }}</h1>
+      <div class="small">Branch: {{ r.branch }} | IFSC: <span data-ev="ifsc">{{ r.ifsc }}</span></div></div>
+    <div style="text-align:right"><b>{% if r.bilingual %}<span class="hi">खाता विवरण</span> / {% endif %}Statement of Account</b><br>
+      <span class="small" data-ev="period">Period: {{ r.period[0] | dt(r.layout) }} to {{ r.period[1] | dt(r.layout) }}</span></div>
+  </div>
+  <table style="margin:14px 0 10px">
+    <tr><td>Account Holder: <b data-ev="holder">{{ r.holder }}</b></td><td>Account No: <b data-ev="account">{{ r.masked }}</b></td>
+      <td>Opening Balance: <b data-ev="opening">{{ r.opening | inr }}</b></td></tr>
+  </table>
+  <table>
+    <tr><th>S.No</th><th>Date</th><th>Narration</th><th>Chq/Ref No</th>
+      <th class="num">Withdrawal (Dr)</th><th class="num">Deposit (Cr)</th><th class="num">Balance</th></tr>
+    {% for row in p.rows %}
+    <tr data-ev="row_{{ row.sno }}">
+      <td>{{ row.sno }}</td><td data-ev="date_{{ row.sno }}">{{ row.date | dt(r.layout) }}</td>
+      <td class="small" data-ev="narr_{{ row.sno }}" style="max-width:420px; word-break:break-all">{{ row.narration }}</td>
+      <td class="small">{{ row.ref }}</td>
+      <td class="num" data-ev="dr_{{ row.sno }}">{% if row.debit %}{{ row.debit | inr }}{% endif %}</td>
+      <td class="num" data-ev="cr_{{ row.sno }}">{% if row.credit %}{{ row.credit | inr }}{% endif %}</td>
+      <td class="num" data-ev="bal_{{ row.sno }}">{{ row.balance | inr }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  <table style="margin-top:12px; width:60%; margin-left:auto">
+    <tr><td>Opening Balance</td><td class="num">{{ r.opening | inr }}</td></tr>
+    <tr><td>Total Debits</td><td class="num">{{ debits | inr }}</td></tr>
+    <tr><td>Total Credits</td><td class="num">{{ credits | inr }}</td></tr>
+    <tr><td><b>Closing Balance</b></td><td class="num" data-ev="closing"><b>{{ p.closing | inr }}</b></td></tr>
+  </table>
+  <p class="small muted" style="margin-top:16px">This is a computer generated statement and does not require a signature.</p>
+  {% if stamp %}<div class="stamp" style="left:{{ stamp.x }}px; top:{{ stamp.y }}px" data-stamp="1">{{ stamp.text }}</div>{% endif %}
+</div>

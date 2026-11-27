@@ -1,0 +1,23 @@
+<div id="doc" style="--w: 980px">
+  <h1 data-ev="company">{{ r.company }}</h1>
+  <p style="text-align:center; margin:6px 0 2px"><b>{% if r.bilingual %}<span class="hi">लाभ और हानि विवरण</span> / {% endif %}Statement of Profit and Loss for the year ended 31 March 20{{ r.years[0][-2:] }}</b></p>
+  <p style="text-align:right; margin-bottom:8px; font-size:15px" data-ev="unit">(All amounts in &#8377; lakh)</p>
+  <table>
+    <tr><th style="width:52%">Particulars</th><th class="num" data-ev="year_0">{{ r.years[0] }}</th><th class="num" data-ev="year_1">{{ r.years[1] }}</th></tr>
+    {% set c = p.cols %}
+    {% for key, label in income %}
+    <tr data-ev="line_{{ key }}"><td>{{ label }}</td><td class="num" data-ev="{{ key }}_0">{{ c[0][key] | inr }}</td><td class="num" data-ev="{{ key }}_1">{{ c[1][key] | inr }}</td></tr>
+    {% endfor %}
+    <tr data-ev="line_total_income"><td><b>Total income</b></td><td class="num" data-ev="total_income_0"><b>{{ c[0].total_income | inr }}</b></td><td class="num" data-ev="total_income_1"><b>{{ c[1].total_income | inr }}</b></td></tr>
+    <tr><td colspan="3"><b>Expenses</b></td></tr>
+    {% for key, label in expenses %}
+    <tr data-ev="line_{{ key }}"><td style="padding-left:22px">{{ label }}</td><td class="num" data-ev="{{ key }}_0">{{ c[0][key] | inr }}</td><td class="num" data-ev="{{ key }}_1">{{ c[1][key] | inr }}</td></tr>
+    {% endfor %}
+    <tr data-ev="line_total_exp"><td><b>Total expenses</b></td><td class="num" data-ev="total_exp_0"><b>{{ c[0].total_exp | inr }}</b></td><td class="num" data-ev="total_exp_1"><b>{{ c[1].total_exp | inr }}</b></td></tr>
+    <tr data-ev="line_pbt"><td><b>Profit before tax</b></td><td class="num" data-ev="pbt_0">{{ c[0].pbt | inr }}</td><td class="num" data-ev="pbt_1">{{ c[1].pbt | inr }}</td></tr>
+    <tr data-ev="line_tax"><td>Tax expense</td><td class="num" data-ev="tax_0">{{ c[0].tax | inr }}</td><td class="num" data-ev="tax_1">{{ c[1].tax | inr }}</td></tr>
+    <tr data-ev="line_pat"><td><b>Profit for the year</b></td><td class="num" data-ev="pat_0"><b>{{ c[0].pat | inr }}</b></td><td class="num" data-ev="pat_1"><b>{{ c[1].pat | inr }}</b></td></tr>
+  </table>
+  <p class="small muted" style="margin-top:14px">The accompanying notes form an integral part of the financial statements.</p>
+  {% if stamp %}<div class="stamp" style="left:{{ stamp.x }}px; top:{{ stamp.y }}px" data-stamp="1">{{ stamp.text }}</div>{% endif %}
+</div>
