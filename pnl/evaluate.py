@@ -62,7 +62,7 @@ class Vertex:
         from google.genai import types
         self.types = types
         self.model = model_id
-        self.client = genai.Client(vertexai=True, project=os.environ.get("PNL_GCP_PROJECT", "saarthi-buildathon-2026"),
+        self.client = genai.Client(vertexai=True, project=os.environ["PNL_GCP_PROJECT"],  # your own billed GCP project; paid calls
                                    location=os.environ.get("PNL_GCP_LOCATION", "global"))
 
     def __call__(self, task, image, mime):

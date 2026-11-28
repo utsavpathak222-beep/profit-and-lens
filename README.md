@@ -96,7 +96,7 @@ Frontier models are saturated on printed invoices, P&L statements and cheques, i
 
 ## Cost
 
-The full-set run used a local model and cost nothing. The Gemini probe was run once on Vertex AI and its responses are saved, so `make verify` re-scores them without any API call.
+The full-set run used a local model and cost nothing. The Gemini probe was run once on Vertex AI and its responses are saved, so `make verify` re-scores them without any API call. To call Gemini yourself, set `PNL_GCP_PROJECT` to your own Google Cloud project; those calls are billed to it.
 
 ## Limits
 
