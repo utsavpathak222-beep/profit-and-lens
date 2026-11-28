@@ -1,6 +1,6 @@
 # Profit & Lens
 
-A visual task factory for Indian financial documents. It generates GST invoices, bank statements, cheques, P&L statements and quarterly charts from seeded synthetic records, photographs them badly on purpose, and writes questions whose answers are computed from the record, not labelled by hand. Every task is checked by an independent OCR engine before it is kept, and every answer is scored by a deterministic checker that has been mutation-tested.
+A visual task factory for Indian financial documents. It generates GST invoices, bank statements, cheques, P&L statements and quarterly charts from seeded synthetic records, photographs them badly on purpose, and writes questions whose answers are computed from the record, not labelled by hand. Every printed value a task depends on must be read back by an independent OCR engine before the task is kept, and every answer is scored by a deterministic checker that has been mutation-tested.
 
 Built solo for the Innodata AI Hackathon, Track 2 (Visual Task Factory).
 
@@ -91,7 +91,7 @@ Frontier models are saturated on printed invoices, P&L statements and cheques, i
 
 - **Checker mutation test:** 32,875 tasks, 272,322 answer variants, 0 failures. The checker must accept every correctly formatted variant (`15,53,488.00`, `15.53488 lakh`, `04052026` from cheque date boxes) and reject every near miss (one step off, x10, day and month swapped, opposite yes/no, wrong row, a refusal on an answerable question). Run it with `make selftest`.
 - **Independent OCR gate:** 372 of 5,189 candidate tasks were rejected (244 illegible, 128 under the stamp). Every rejection and its reason is in `tasks/rejected.jsonl`.
-- **Degradation ladder:** 345 tasks were rendered at level 0 and level 3 from the same record. The local model scored 56.8% and 54.5%. Because the validator removes anything a strong OCR engine cannot read, degradation tests robustness, not guesswork on unreadable text.
+- **Degradation ladder:** 60 records were rendered at all four levels, giving 345 same-question pairs at level 0 and level 3. The local model scored 56.8% and 54.5%. Because the validator removes anything a strong OCR engine cannot read, degradation tests robustness, not guesswork on unreadable text.
 - **Unit tests:** 10 tests (`make test`).
 
 ## Cost
@@ -101,5 +101,6 @@ The full-set run used a local model and cost nothing. The Gemini probe was run o
 ## Limits
 
 - The documents are synthetic. Layouts vary by template, fonts and seeds, but they are not scans of real documents.
+- Bank, merchant and person names appear only for realism. Every account number, IFSC, GSTIN, amount and name pairing is generated from a seed and does not describe a real account, business or transaction.
 - The probe has 206 tasks, enough to see the saturation pattern but with wide confidence intervals (about plus or minus 4 points).
 - All runs use one prompt format. A different prompt could move the local model's numbers.

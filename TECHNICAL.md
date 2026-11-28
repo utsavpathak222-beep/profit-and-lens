@@ -41,7 +41,7 @@ The 780 images in `tasks/` vary on these axes, each drawn from the seed:
 | Degradation | level 0 to 3 (rotation up to 3 degrees, perspective, blur, JPEG down to quality 45, gamma, noise, shadow, downscale) |
 | Difficulty tier | standard or hard (50%): longer statements (40 to 55 rows over 90 days), charts with value labels removed and only 3 axis ticks, what-if and weekday questions, transposed-digit anomalies |
 | Anomaly | none (524 images) or one of 9 planted errors (256 images) |
-| Ladder | 240 records rendered at both level 0 and level 3 so the effect of damage can be measured on the same content |
+| Ladder | 60 records rendered at all four levels (240 images), so the effect of damage can be measured on the same content |
 
 Answer types are money (1,329), absent (780), number (625), integer count (560), yes/no (503), choice (360), text (288), date (213) and statement row (159).
 
