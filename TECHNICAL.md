@@ -92,7 +92,7 @@ Validation uses an OCR engine that is not one of the evaluated models. A model t
 
 `check.py` parses the model's reply by the task's answer type:
 
-- **money and number:** accepts Indian or Western grouping, `₹`/`Rs.`, lakh and crore words, parentheses for negatives, a number inside a sentence. Relative tolerance per template (0.5% for money, tighter or wider for estimates and percentages).
+- **money and number:** accepts Indian or Western grouping, `₹`/`Rs.`, lakh and crore words, parentheses for negatives, a number inside a sentence. Absolute tolerance per template: money must match to the paisa (plus or minus 0.005), P&L profit converted from lakh to rupees allows plus or minus 0.5, values read off labelled charts 0.05, computed percentages 0.1 to 0.15 points, margin estimates from unlabelled charts 1.5 points, and revenue estimates from unlabelled charts 2.5% or 4% of the axis span.
 - **date:** day-first, as on Indian documents. `04/05/2026`, `4 May 2026` and `04052026` (cheque date boxes) are 4 May; `05/04/2026` is wrong.
 - **absent:** accepts phrasings of "not present" and rejects any value. An absent-style reply to an answerable question is wrong (counted as a false refusal).
 - **choice and row:** exactly one option; hedging between two options is wrong.

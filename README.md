@@ -104,3 +104,4 @@ The full-set run used a local model and cost nothing. The Gemini probe was run o
 - Bank, merchant and person names appear only for realism. Every account number, IFSC, GSTIN, amount and name pairing is generated from a seed and does not describe a real account, business or transaction.
 - The probe has 206 tasks, enough to see the saturation pattern but with wide confidence intervals (about plus or minus 4 points).
 - All runs use one prompt format. A different prompt could move the local model's numbers.
+- Numeric answers are scored on the first number in the reply, so a hedged "X or Y" would be judged on X. None of the saved responses does this.
